@@ -30,14 +30,14 @@ import datetime
 import aiohttp
 
 bot = Client("bot",
-             bot_token= "8450492472:AAE1f9y5epvaQYjxMIRXlPKdbE5P8STHaUk", 
+             bot_token= "8030977603:AAGJd19-6hXLNRvURLfa_fSOH-HVbVbuoD4", 
              #bot_token= os.environ.get("BOT_TOKEN"),
-             api_id= 30560523,
-             api_hash= "17ab58948bc24d85d961a39e058478a2")
-auth_users = [8342427239]
+             api_id= 26271673,
+             api_hash= "0e807111856890e4770b3e5a3324ec5f")
+auth_users = [820017857]
 #romeo  
 
-owner_id = 8342427239
+owner_id = 820017857
 # Extras 
 failed_links = []  # List to store failed links
 fail_cap =f"**➜ This file Contain Failed Downloads while Downloding \n You Can Retry them one more time **"
